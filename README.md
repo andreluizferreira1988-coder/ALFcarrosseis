@@ -1,4 +1,4 @@
-# ALFcarrosseis v1.1.0 — carrossel animado para Instagram, na batida, R$0
+# ALFcarrosseis v1.2.0 — carrossel animado para Instagram, na batida, R$0
 
 Skill criada por André (Andre Luiz Ferreira). Cada slide é um vídeo curto em loop, com motion design feito por código (HyperFrames + GSAP), tudo caindo na batida de 120 BPM, um elemento que atravessa os slides, música contínua gerada por código e camada de SFX reais no frame exato. Direção visual de papel texturizado claro, headline gigante com palavra-destaque e objeto em camadas de papel recortado. Custo: R$0.
 
@@ -8,8 +8,15 @@ Pacotes de fontes OFL que combinam por clima (8 climas de fontes OFL + paletas).
 
 Fluxo fácil: pede o tema, indica cores/paletas, entrega imagens para aprovação e só depois gera o carrossel animado.
 
-Teste aprovado: Davi e Golias (6 slides, tema bíblico), aprovado por André em 2026-12-15 e transformado nesta skill.
+## Novidades da v1.2.0
 
-Motor original Carrossel Vivo de Matheus Celtic (Criadores IA), MIT, creditado no pacote. Inclui ALF Motion Kit (gate, anti-repetição, motion score, tokens) e real-sfx englobada como camada de som do pipeline.
+- Biblioteca de 22 SFX CC0, conferidos som a som, integrada ao pipeline com trilha separada.
+- Orçamento de texto por caixa como gate antes das imagens de aprovação.
+- Formatos 4:5, 3:4 e Stories e fluxo fácil mantidos.
+- Provas em vídeo dos formatos novos adiadas a pedido de André.
 
-Pacote completo: baixe ALFcarrosseis-v1.1.0.zip na Release v1.1.0.
+Teste aprovado: Davi e Golias (6 slides, tema bíblico), aprovado por André em 2026-12-15 e transformado em skill.
+
+Motor original Carrossel Vivo de Matheus Celtic (Criadores IA), MIT, creditado no pacote. Inclui ALF (Andre Luiz Ferreira), também com licença MIT.
+
+Pacote completo: baixe ALFcarrosseis-v1.2.0.zip na Release v1.2.0.
