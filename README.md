@@ -1,30 +1,30 @@
-# ALFcarrosseis v2.1.0 — Start Edition: carrossel animado profissional para Instagram, na batida, R$0
+# ALFcarrosseis v3.3.0 — carrossel animado profissional para Instagram, na batida, R$0
 
 Skill criada por André (Andre Luiz Ferreira). Cada slide é um vídeo curto em loop, com motion design sincronizado à batida, gerado por script, sem editor de vídeo.
 
-## Novidades da v2.1.0 — Start Edition
+## Novidades da v3.3.0
 
-- **Onboarding por nicho:** começo guiado com **7 nichos**, **perfil salvo** para reaproveitar suas preferências e um **projeto de 5 slides** para sair do zero já com um carrossel completo.
-- **Portabilidade multi-plataforma:** o guia **INSTALL.md** do pacote mostra como instalar e usar a skill no **Codex**, no **Claude Code**, no **Gemini CLI**, no **ChatGPT** e no **ManyChat**.
-- **Interfaces e SVG:** novas **interfaces/widgets em SVG** e **4 presets novos** de animação — agora são **27 presets** no total.
-- **Dispositivos SVG nos 13 modelos:** os 13 modelos/estilos ganharam dispositivos desenhados em SVG, cada um com direção de arte própria.
-- **10 packs de fontes OFL:** dez pacotes de fontes sob licença OFL (SIL Open Font License), prontos para usar nos slides.
-- **Formatos:** 4:5 (1080x1350), 3:4 (1080x1440) e Stories (1080x1920).
-- **22 SFX CC0:** 22 efeitos sonoros sob licença CC0 para acompanhar a batida.
+- **Art Direction Engine + Color Engine:** direção de arte a partir do **briefing**, com **ponto focal** definido e paleta validada por contraste **WCAG**.
+- **Layout Engine + Typography Engine:** **4 variações** de layout e tipografia para escolher a melhor composição de cada carrossel.
+- **Graphic Engine SVG:** elementos gráficos e dispositivos desenhados em **SVG**, nítidos em qualquer formato.
+- **QC Visual 0–100:** controle de qualidade visual com nota de **0 a 100** para revisar cada lâmina antes de publicar.
 
-## Download
+## O que continua na v3.3.0
 
-O pacote completo está na **Release v2.1.0** deste repositório: baixe o arquivo `ALFcarrosseis-v2.1.0.zip` anexado à release e siga o `INSTALL.md` para a sua plataforma.
+- **27 presets** de animação.
+- **13 estilos com direção própria** (modelos/estilos).
+- **10 packs de fontes OFL** (licença livre para uso comercial).
+- **Onboarding por nicho:** começo guiado por nicho, com perfil salvo para reaproveitar suas preferências.
+- **Portabilidade multi-plataforma:** o guia **INSTALL.md** do pacote mostra como instalar e usar a skill em diferentes plataformas e agentes de IA.
+- **Formatos 4:5, 3:4 e Stories (9:16)** para o feed e os stories do Instagram.
+- **22 efeitos sonoros CC0** (SFX) livres para uso comercial, sincronizados à batida.
 
-## Como funciona
+## Como baixar
 
-1. No onboarding, escolha o seu nicho (entre os 7 disponíveis); o perfil fica salvo para os próximos projetos.
-2. Descreva o tema e aprove as lâminas de exemplo (imagens) antes de renderizar.
-3. O projeto de 5 slides é gerado com estilo visual e preset de animação selecionáveis, nos formatos 4:5, 3:4 ou Stories.
-4. A renderização usa HTML + GSAP + ffmpeg, com as animações sincronizadas ao BPM da trilha.
+O pacote completo está na **[Release v3.3.0](https://github.com/andreluizferreira1988-coder/ALFcarrosseis/releases/tag/v3.3.0)**: baixe o arquivo **ALFcarrosseis-v3.3.0.zip** anexado à release, descompacte e siga o **INSTALL.md** incluído no pacote.
 
-## Créditos
+## Créditos e licença
 
-Criado por André (Andre Luiz Ferreira). Créditos a **Matheus Celtic**, sob licença **MIT**, pelas contribuições incorporadas a esta edição.
-
-Fontes dos 10 packs sob licença OFL e efeitos sonoros (22 SFX) sob licença CC0, conforme indicado no pacote.
+- Criação: **André (Andre Luiz Ferreira)**.
+- Crédito a **Matheus Celtic**, sob licença **MIT**, conforme os créditos do pacote.
+- Fontes dos packs: licenças **OFL**. Efeitos sonoros: **CC0**.
