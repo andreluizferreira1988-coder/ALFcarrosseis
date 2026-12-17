@@ -1,30 +1,29 @@
-# ALFcarrosseis v3.3.0 — carrossel animado profissional para Instagram, na batida, R$0
+# ALFcarrosseis v4.0.0 — carrossel animado profissional para Instagram, na batida, R$0
 
 Skill criada por André (Andre Luiz Ferreira). Cada slide é um vídeo curto em loop, com motion design sincronizado à batida, gerado por script, sem editor de vídeo.
 
-## Novidades da v3.3.0
+## Novidades da v4.0.0
 
-- **Art Direction Engine + Color Engine:** direção de arte a partir do **briefing**, com **ponto focal** definido e paleta validada por contraste **WCAG**.
-- **Layout Engine + Typography Engine:** **4 variações** de layout e tipografia para escolher a melhor composição de cada carrossel.
-- **Graphic Engine SVG:** elementos gráficos e dispositivos desenhados em **SVG**, nítidos em qualquer formato.
-- **QC Visual 0–100:** controle de qualidade visual com nota de **0 a 100** para revisar cada lâmina antes de publicar.
+- **Camada herói:** objeto recortado com sombra projetada, glow e profundidade, com **sandwich tipográfico** (palavra gigante atrás do objeto e headline na frente), fundo desfocado, luz e grão sobre tudo e microdetalhes de cantos (numeração, código de barras, seta desenhada, selo).
+- **5 modelos assinatura novos:** `cromado-rosa`, `roxo-heroi`, `vermelho-editorial`, `lima-assinatura` e `dark-cinema` — **18 estilos** no total.
+- **Tipografia mista:** display condensada + script manuscrita na palavra-chave (Caveat, OFL) + serifada itálica + microtexto, em 5 packs assinatura.
+- **Assets originais** gerados para a skill, com fundo removido via **rembg/ISNet** (MIT) — sem personagem nem marca de terceiros. A camada aceita trocar o asset por foto própria ou stock licenciado recortado.
+- **Correção:** a bola laranja não aparece mais estacionada no canto — só com `"bola": true` explícito no slide.
 
-## O que continua na v3.3.0
+## O que continua
 
-- **27 presets** de animação.
-- **13 estilos com direção própria** (modelos/estilos).
-- **10 packs de fontes OFL** (licença livre para uso comercial).
-- **Onboarding por nicho:** começo guiado por nicho, com perfil salvo para reaproveitar suas preferências.
-- **Portabilidade multi-plataforma:** o guia **INSTALL.md** do pacote mostra como instalar e usar a skill em diferentes plataformas e agentes de IA.
-- **Formatos 4:5, 3:4 e Stories (9:16)** para o feed e os stories do Instagram.
-- **22 efeitos sonoros CC0** (SFX) livres para uso comercial, sincronizados à batida.
+- **27 presets** de animação e helpers da camada herói seekáveis a 120 BPM.
+- **Art Direction Engine + Color Engine**, Layout/Typography Engines, Graphic Engine SVG e **QC Visual 0–100** (v3.3.0).
+- **Onboarding por nicho** e portabilidade multi-plataforma via **INSTALL.md**.
+- **Formatos 4:5, 3:4 e Stories (9:16)**.
+- **22 efeitos sonoros CC0** sincronizados à batida.
 
 ## Como baixar
 
-O pacote completo está na **[Release v3.3.0](https://github.com/andreluizferreira1988-coder/ALFcarrosseis/releases/tag/v3.3.0)**: baixe o arquivo **ALFcarrosseis-v3.3.0.zip** anexado à release, descompacte e siga o **INSTALL.md** incluído no pacote.
+O pacote completo está na **[Release v4.0.0](https://github.com/andreluizferreira1988-coder/ALFcarrosseis/releases/tag/v4.0.0)**: baixe o arquivo **ALFcarrosseis-v4.0.0.zip** anexado à release, descompacte e siga o **INSTALL.md** incluído no pacote.
 
 ## Créditos e licença
 
 - Criação: **André (Andre Luiz Ferreira)**.
 - Crédito a **Matheus Celtic**, sob licença **MIT**, conforme os créditos do pacote.
-- Fontes dos packs: licenças **OFL**. Efeitos sonoros: **CC0**.
+- Fontes dos packs: licenças **OFL**. Efeitos sonoros: **CC0**. Recorte de fundo: **rembg** (MIT).
